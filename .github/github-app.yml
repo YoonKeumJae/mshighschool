@@ -1,0 +1,6 @@
+scripts:
+  - name: Run
+    command: python -m http.server 8000 --bind 127.0.0.1
+
+server_ready_pattern: '(http://127\.0\.0\.1:8000/)'
+auto_open_in_browser: true
