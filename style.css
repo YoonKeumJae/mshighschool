@@ -708,36 +708,102 @@ h2 {
   font-size: 17px;
 }
 
-.participation-section {
+.booths-section {
+  scroll-margin-top: 24px;
   padding-bottom: 48px;
 }
 
-.participation-card {
-  padding: 7px;
-  border: 1px solid var(--color-border);
-  border-radius: 20px;
-  background: var(--color-surface-overlay);
-  box-shadow: 0 8px 22px rgb(33 46 49 / 8%);
+.booths-section .section-heading p {
+  margin: 8px 0 0;
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 1.6;
 }
 
-.participation-button {
+.booth-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.booth-card {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+  background: var(--color-surface-overlay);
+  box-shadow: 0 10px 26px rgb(33 46 49 / 10%);
+}
+
+.booth-card-heading {
   display: flex;
-  width: 100%;
-  min-height: 62px;
   align-items: center;
-  justify-content: space-between;
-  padding: 0 19px;
-  border: 0;
-  border-radius: 15px;
-  background: var(--color-action-background);
-  color: var(--color-action-text);
-  cursor: pointer;
-  font-size: 17px;
+  gap: 10px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.booth-number {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
   font-weight: 800;
 }
 
-.participation-button span {
-  font-size: 22px;
+.booth-card h3 {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.booth-details {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+
+.booth-details div {
+  display: grid;
+  grid-template-columns: minmax(112px, max-content) minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+.booth-details dt {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.booth-details dd {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.safety-note {
+  display: grid;
+  gap: 4px;
+  margin: 18px 0 0;
+  padding: 14px;
+  border-left: 4px solid var(--color-accent);
+  border-radius: 10px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.safety-note strong {
+  font-size: 14px;
 }
 
 .schedule-section {
@@ -999,10 +1065,12 @@ h2 {
     font-size: 18px;
   }
 
-  .participation-button {
-    min-height: 70px;
-    padding-inline: 25px;
-    font-size: 19px;
+  .booth-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booth-card {
+    padding: 24px;
   }
 
   .schedule-section {
