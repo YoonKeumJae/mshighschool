@@ -30,7 +30,7 @@
 
         <nav class="primary-navigation" id="primary-navigation" aria-label="주요 메뉴">
           <a class="navigation-link is-current" href="#home" aria-current="page">홈</a>
-          <button class="navigation-link" type="button" data-coming-soon>시간표</button>
+          <a class="navigation-link" href="#schedule">시간표</a>
           <button class="navigation-link" type="button" data-coming-soon>부스 안내</button>
           <button class="navigation-link" type="button" data-coming-soon>회차 시간표</button>
           <button class="navigation-link" type="button" data-coming-soon>오시는 길</button>
@@ -112,16 +112,101 @@
         </div>
       </section>
 
+      <section class="schedule-section page-width" id="schedule" aria-labelledby="schedule-title">
+        <div class="section-heading schedule-heading">
+          <p class="schedule-date"><time datetime="2026-12-12">2026년 12월 12일 토요일</time></p>
+          <h2 id="schedule-title">축제 하루 시간표</h2>
+          <p class="schedule-description">시간순으로 오늘의 일정을 확인해 주세요.</p>
+        </div>
+
+        <ol class="schedule-timeline">
+          <li class="schedule-item">
+            <article class="schedule-card">
+              <p class="schedule-time">
+                <time datetime="08:40">08:40</time>–<time datetime="09:40">09:40</time>
+              </p>
+              <h3>부스 설치·최종 점검</h3>
+              <dl class="schedule-details">
+                <div><dt>장소</dt><dd>각 부스</dd></div>
+                <div><dt>담당</dt><dd>부스 책임 교사·도우미</dd></div>
+              </dl>
+            </article>
+          </li>
+          <li class="schedule-item">
+            <article class="schedule-card">
+              <p class="schedule-time">
+                <time datetime="10:00">10:00</time>–<time datetime="10:20">10:20</time>
+              </p>
+              <h3>개회 <span class="schedule-note">(학생자치회 진행)</span></h3>
+              <dl class="schedule-details">
+                <div><dt>장소</dt><dd>체육관 2층 대강당(마소홀)</dd></div>
+                <div><dt>담당</dt><dd>김마소·박마소</dd></div>
+              </dl>
+            </article>
+          </li>
+          <li class="schedule-item">
+            <article class="schedule-card">
+              <p class="schedule-time">
+                <time datetime="10:20">10:20</time>–<time datetime="12:20">12:20</time>
+              </p>
+              <h3>1차 부스 운영</h3>
+              <p class="schedule-note">4개 부스 · 4회 운영 · 회당 25분</p>
+              <dl class="schedule-details">
+                <div><dt>장소</dt><dd>4개 부스</dd></div>
+                <div><dt>담당</dt><dd>1차 도우미</dd></div>
+              </dl>
+            </article>
+          </li>
+          <li class="schedule-item">
+            <article class="schedule-card">
+              <p class="schedule-time">
+                <time datetime="12:20">12:20</time>–<time datetime="13:10">13:10</time>
+              </p>
+              <h3>점심(급식)</h3>
+              <dl class="schedule-details">
+                <div><dt>장소</dt><dd>급식실</dd></div>
+                <div><dt>담당</dt><dd>별도 안내 없음</dd></div>
+              </dl>
+            </article>
+          </li>
+          <li class="schedule-item">
+            <article class="schedule-card">
+              <p class="schedule-time">
+                <time datetime="13:10">13:10</time>–<time datetime="14:40">14:40</time>
+              </p>
+              <h3>2차 부스 운영</h3>
+              <p class="schedule-note">4개 부스 · 3회 운영</p>
+              <dl class="schedule-details">
+                <div><dt>장소</dt><dd>4개 부스</dd></div>
+                <div><dt>담당</dt><dd>2차 도우미</dd></div>
+              </dl>
+            </article>
+          </li>
+          <li class="schedule-item">
+            <article class="schedule-card">
+              <p class="schedule-time">
+                <time datetime="14:40">14:40</time>–<time datetime="15:00">15:00</time>
+              </p>
+              <h3>폐회·정리, 만족도 설문(QR)</h3>
+              <dl class="schedule-details">
+                <div><dt>장소</dt><dd>각 부스·교실</dd></div>
+                <div><dt>담당</dt><dd>담임·부스 책임 교사</dd></div>
+              </dl>
+            </article>
+          </li>
+        </ol>
+      </section>
+
       <section class="shortcuts-section page-width" aria-labelledby="shortcuts-title">
         <div class="section-heading">
           <h2 id="shortcuts-title">메뉴 바로가기</h2>
         </div>
         <div class="shortcut-grid">
-          <button class="shortcut-card" type="button" data-coming-soon>
+          <a class="shortcut-card" href="#schedule">
             <span class="shortcut-number" aria-hidden="true">01</span>
             <span class="shortcut-title">시간표</span>
             <span class="shortcut-arrow" aria-hidden="true">↗</span>
-          </button>
+          </a>
           <button class="shortcut-card" type="button" data-coming-soon>
             <span class="shortcut-number" aria-hidden="true">02</span>
             <span class="shortcut-title">부스 안내</span>
