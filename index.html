@@ -32,7 +32,7 @@
           <a class="navigation-link is-current" href="#home" aria-current="page">홈</a>
           <button class="navigation-link" type="button" data-coming-soon>시간표</button>
           <button class="navigation-link" type="button" data-coming-soon>부스 안내</button>
-          <button class="navigation-link" type="button" data-coming-soon>회차 시간표</button>
+          <a class="navigation-link" href="#round-schedule">회차 시간표</a>
           <button class="navigation-link" type="button" data-coming-soon>오시는 길</button>
         </nav>
 
@@ -127,11 +127,11 @@
             <span class="shortcut-title">부스 안내</span>
             <span class="shortcut-arrow" aria-hidden="true">↗</span>
           </button>
-          <button class="shortcut-card" type="button" data-coming-soon>
+          <a class="shortcut-card" href="#round-schedule">
             <span class="shortcut-number" aria-hidden="true">03</span>
             <span class="shortcut-title">회차 시간표</span>
             <span class="shortcut-arrow" aria-hidden="true">↗</span>
-          </button>
+          </a>
           <button class="shortcut-card" type="button" data-coming-soon>
             <span class="shortcut-number" aria-hidden="true">04</span>
             <span class="shortcut-title">오시는 길</span>
@@ -145,6 +145,61 @@
           <button class="participation-button" type="button" data-coming-soon>
             체험 신청하기 <span aria-hidden="true">→</span>
           </button>
+        </div>
+      </section>
+
+      <section class="schedule-section page-width" id="round-schedule" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <p class="schedule-kicker">부스별 회차 시간표</p>
+          <h2 id="schedule-title">네 부스는 모두 같은 회차로 운영됩니다</h2>
+        </div>
+
+        <div class="schedule-notes" aria-label="회차 운영 안내">
+          <p><strong>회차당 체험 시간</strong> 25분</p>
+          <p><strong>회차 사이 휴식</strong> 5분</p>
+          <p><strong>회차당 정원</strong> 20명</p>
+        </div>
+
+        <div class="schedule-table-wrapper">
+          <table class="schedule-table">
+            <caption>2026 마소 학교 축제 부스 회차별 운영 시간</caption>
+            <thead>
+              <tr>
+                <th scope="col">회차</th>
+                <th scope="col">운영 시간</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1차-1</th>
+                <td><time datetime="2026-12-12T10:20">10:20</time>~<time datetime="2026-12-12T10:45">10:45</time></td>
+              </tr>
+              <tr>
+                <th scope="row">1차-2</th>
+                <td><time datetime="2026-12-12T10:50">10:50</time>~<time datetime="2026-12-12T11:15">11:15</time></td>
+              </tr>
+              <tr>
+                <th scope="row">1차-3</th>
+                <td><time datetime="2026-12-12T11:20">11:20</time>~<time datetime="2026-12-12T11:45">11:45</time></td>
+              </tr>
+              <tr>
+                <th scope="row">1차-4</th>
+                <td><time datetime="2026-12-12T11:50">11:50</time>~<time datetime="2026-12-12T12:15">12:15</time></td>
+              </tr>
+              <tr>
+                <th scope="row">2차-1</th>
+                <td><time datetime="2026-12-12T13:10">13:10</time>~<time datetime="2026-12-12T13:35">13:35</time></td>
+              </tr>
+              <tr>
+                <th scope="row">2차-2</th>
+                <td><time datetime="2026-12-12T13:40">13:40</time>~<time datetime="2026-12-12T14:05">14:05</time></td>
+              </tr>
+              <tr>
+                <th scope="row">2차-3</th>
+                <td><time datetime="2026-12-12T14:10">14:10</time>~<time datetime="2026-12-12T14:35">14:35</time></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
     </main>
